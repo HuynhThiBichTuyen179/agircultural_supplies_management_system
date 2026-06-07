@@ -1,0 +1,1247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLVTNN\\QLVTNN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|d:\\qlvtnn\\qlvtnn\\qlvtnn\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\reportbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\reportbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlycongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlycongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\congnokhbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\congnokhbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\congnonccbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\congnonccbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\congnokhachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\congnokhachhangbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\authbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\authbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\accountbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\accountbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\productbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\productbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\phieunhapbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\phieunhapbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\phieuchinobus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\phieuchinobus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\hoadonbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\hoadonbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\employeebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\employeebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\customerbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\customerbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\chitiethoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\chitiethoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\accountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlybanhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmtrangchu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlysp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlysp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmcongnokh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmcongnokh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmcongnoncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmcongnoncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlykhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlykhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlynhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlynhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlynhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlynhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmcongnokh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmcongnokh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\productsaveinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\productsaveinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlytaikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlycongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlycongno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmcongnoncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmcongnoncc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmbaocaothongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmbaocaothongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\accountdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\accountdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmtrangchu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmtrangchu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\loginresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\loginresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\phieuthunodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\phieuthunodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\bus\\supplierbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\bus\\supplierbus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\gui\\banhanguihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\gui\\banhanguihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\gui\\accountuihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\gui\\accountuihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\hoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\hoadondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\congnonccdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\congnonccdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dto\\congnokhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dto\\congnokhdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\hoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\hoadondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Downloads\\HoaDonBUS.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\supplierdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\supplierdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmquanlykhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmquanlykhohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmbaocaothongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmbaocaothongke.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\gui\\productuihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\gui\\productuihelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\phieunhapdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\phieunhapdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\gui\\optionalnumericinputhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\gui\\optionalnumericinputhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\reportdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\reportdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\phieunhapschemacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\phieunhapschemacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\phieuchinodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\phieuchinodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\hoadonschemacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\hoadonschemacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\employeedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\employeedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\congnonccdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\congnonccdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\dal\\authdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\dal\\authdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\frmnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\frmnhacungcap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\data\\qlvtudbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\data\\qlvtudbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|D:\\QLVTNN\\QLVTNN\\qlvtnn\\data\\efdatatablehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23423461-1250-4C43-8EB6-D9F9D4BB4FCA}|QLVTNN\\QLVTNN.csproj|solutionrelative:qlvtnn\\data\\efdatatablehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuThuNoDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLVTNN\\DAL\\PhieuThuNoDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CongNoKhDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLVTNN\\DAL\\CongNoKhDAL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuThuNoBUS.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLVTNN\\BUS\\PhieuThuNoBUS.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\SupplierDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLVTNN\\DTO\\SupplierDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CustomerDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:QLVTNN\\DTO\\CustomerDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\App.config",
+              "RelativeDocumentMoniker": "QLVTNN\\App.config",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\App.config",
+              "RelativeToolTip": "QLVTNN\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-23T00:38:48.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CongNoKhachHangBLL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CongNoKhachHangBLL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\CongNoKhachHangBLL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CongNoKhachHangBLL.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\CongNoKhachHangBLL.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAwwKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T14:10:05.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PhieuChiNoBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuChiNoBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\PhieuChiNoBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuChiNoBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\PhieuChiNoBUS.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:51:52.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HoaDonBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\HoaDonBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\HoaDonBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\HoaDonBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\HoaDonBUS.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:51:44.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmQuanLyCongNo.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyCongNo.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyCongNo.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyCongNo.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyCongNo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:46:17.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\ReportBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\ReportBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\ReportBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\ReportBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:00:07.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmTrangChu.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmTrangChu.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmTrangChu.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmTrangChu.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmTrangChu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:16:10.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PhieuNhapBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuNhapBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\PhieuNhapBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuNhapBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\PhieuNhapBUS.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:51:56.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\AccountBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\AccountBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\AccountBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\AccountBUS.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:46:34.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\ProductBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\ProductBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\ProductBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\ProductBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:52:23.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CongNoNCCBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CongNoNCCBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\CongNoNCCBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CongNoNCCBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\CongNoNCCBUS.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAqwJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:51:05.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CongNoKHBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CongNoKHBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\CongNoKHBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CongNoKHBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\CongNoKHBUS.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwFUAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:50:48.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\AuthBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\AuthBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\AuthBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\AuthBUS.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:50:39.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\EmployeeBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\EmployeeBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\EmployeeBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\EmployeeBUS.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:51:30.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CustomerBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CustomerBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\CustomerBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\CustomerBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\CustomerBUS.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:51:25.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChiTietHoaDonDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\ChiTietHoaDonDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\ChiTietHoaDonDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\ChiTietHoaDonDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\ChiTietHoaDonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:05.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AccountDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\AccountDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\AccountDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\AccountDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\AccountDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:02.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmQuanLyBanHang.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyBanHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyBanHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyBanHang.cs",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyBanHang.cs",
+              "ViewState": "AgIAAA4CAAAAAAAAAAAnwBkCAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:10:37.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmQuanLyBanHang.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyBanHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyBanHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyBanHang.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyBanHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:09:14.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmQuanLyTaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyTaiKhoan.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyTaiKhoan.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyTaiKhoan.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyTaiKhoan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:49:12.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmNhanVien.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhanVien.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmNhanVien.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhanVien.cs",
+              "RelativeToolTip": "QLVTNN\\FrmNhanVien.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAIAzwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T10:16:41.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhanVien.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmNhanVien.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhanVien.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:45:45.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmTrangChu.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmTrangChu.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmTrangChu.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmTrangChu.cs",
+              "RelativeToolTip": "QLVTNN\\FrmTrangChu.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAswJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T04:39:57.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmLogin.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmLogin.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:06:32.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmCongNoNCC.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoNCC.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmCongNoNCC.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoNCC.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmCongNoNCC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:45:11.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmKhachHang.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmKhachHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmKhachHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmKhachHang.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmKhachHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:47:52.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FrmQuanLyKhoHang.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyKhoHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyKhoHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyKhoHang.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyKhoHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:46:18.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmCongNoKH.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmCongNoKH.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmCongNoKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:45:41.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmQuanLySP.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\frmQuanLySP.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\frmQuanLySP.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\frmQuanLySP.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\frmQuanLySP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:47:26.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FrmNhaCungCap.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhaCungCap.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmNhaCungCap.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhaCungCap.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmNhaCungCap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:07:06.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FrmQuanLyNhapHang.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyNhapHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyNhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:09:20.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FrmQuanLyNhapHang.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyNhapHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyNhapHang.cs",
+              "ViewState": "AgIAAN4BAAAAAAAAAAArwPMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:09:23.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FrmCongNoKH.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmCongNoKH.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs",
+              "RelativeToolTip": "QLVTNN\\FrmCongNoKH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T02:01:04.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProductSaveInput.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\ProductSaveInput.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\ProductSaveInput.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\ProductSaveInput.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\ProductSaveInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:24.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmLogin.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmLogin.cs",
+              "RelativeToolTip": "QLVTNN\\FrmLogin.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADgvz0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:48:06.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FrmKhachHang.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmKhachHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmKhachHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmKhachHang.cs",
+              "RelativeToolTip": "QLVTNN\\FrmKhachHang.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAArwHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:06:55.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FrmQuanLyTaiKhoan.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyTaiKhoan.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyTaiKhoan.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyTaiKhoan.cs",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyTaiKhoan.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:51:23.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FrmQuanLyCongNo.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyCongNo.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyCongNo.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyCongNo.cs",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyCongNo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwEIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T05:25:04.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FrmCongNoNCC.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoNCC.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmCongNoNCC.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoNCC.cs",
+              "RelativeToolTip": "QLVTNN\\FrmCongNoNCC.cs",
+              "ViewState": "AgIAAHgBAAAAAAAAAAAnwFcCAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:31:56.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FrmBaoCaoThongKe.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmBaoCaoThongKe.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmBaoCaoThongKe.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmBaoCaoThongKe.cs [Design]",
+              "RelativeToolTip": "QLVTNN\\FrmBaoCaoThongKe.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:08:14.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AccountDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\AccountDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\AccountDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\AccountDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\AccountDAL.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:52:38.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Session.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\Session.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\Session.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\Session.cs",
+              "RelativeToolTip": "QLVTNN\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T01:14:23.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FrmTrangChu.Designer.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmTrangChu.Designer.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmTrangChu.Designer.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmTrangChu.Designer.cs",
+              "RelativeToolTip": "QLVTNN\\FrmTrangChu.Designer.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAApwAYBAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T01:23:28.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginResultDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\LoginResultDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\LoginResultDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\LoginResultDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\LoginResultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:20.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "SupplierDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\SupplierDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\SupplierDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\SupplierDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\SupplierDTO.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:25.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\ProductDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\ProductDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\ProductDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:22.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PhieuThuNoDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\PhieuThuNoDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\PhieuThuNoDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\PhieuThuNoDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\PhieuThuNoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:21.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BanHangUIHelper.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\BanHangUIHelper.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\GUI\\BanHangUIHelper.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\BanHangUIHelper.cs",
+              "RelativeToolTip": "QLVTNN\\GUI\\BanHangUIHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:39:11.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "AccountUIHelper.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\AccountUIHelper.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\GUI\\AccountUIHelper.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\AccountUIHelper.cs",
+              "RelativeToolTip": "QLVTNN\\GUI\\AccountUIHelper.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:47:24.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SupplierBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\SupplierBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\SupplierBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\SupplierBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\SupplierBUS.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:00:10.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "HoaDonDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\HoaDonDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\HoaDonDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\HoaDonDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\HoaDonDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:12.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "CustomerDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CustomerDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\CustomerDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CustomerDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\CustomerDTO.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:10.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CongNoNccDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CongNoNccDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\CongNoNccDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CongNoNccDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\CongNoNccDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:09.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CongNoKhDTO.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CongNoKhDTO.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DTO\\CongNoKhDTO.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DTO\\CongNoKhDTO.cs",
+              "RelativeToolTip": "QLVTNN\\DTO\\CongNoKhDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:58:06.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "HoaDonDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\HoaDonDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\HoaDonDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\HoaDonDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\HoaDonDAL.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAAAqwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:54:00.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "HoaDonBUS.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\HoaDonBUS.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\HoaDonBUS.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:45:21.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SupplierDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\SupplierDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\SupplierDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\SupplierDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\SupplierDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:55:48.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ProductDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\ProductDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\ProductDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\ProductDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\ProductDAL.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:55:45.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "FrmQuanLyKhoHang.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyKhoHang.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmQuanLyKhoHang.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyKhoHang.cs",
+              "RelativeToolTip": "QLVTNN\\FrmQuanLyKhoHang.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAIA7wEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:51:34.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ProductUIHelper.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\ProductUIHelper.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\GUI\\ProductUIHelper.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\ProductUIHelper.cs",
+              "RelativeToolTip": "QLVTNN\\GUI\\ProductUIHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:56:00.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "FrmBaoCaoThongKe.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmBaoCaoThongKe.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmBaoCaoThongKe.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmBaoCaoThongKe.cs",
+              "RelativeToolTip": "QLVTNN\\FrmBaoCaoThongKe.cs",
+              "ViewState": "AgIAABEEAAAAAAAAAAAtwCgEAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:11:24.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ReportDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\ReportDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\ReportDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\ReportDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\ReportDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:55:47.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "PhieuThuNoDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuThuNoDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\PhieuThuNoDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuThuNoDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\PhieuThuNoDAL.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:55:44.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PhieuNhapDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuNhapDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\PhieuNhapDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuNhapDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\PhieuNhapDAL.cs",
+              "ViewState": "AgIAAIEBAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:54:56.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "OptionalNumericInputHelper.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\OptionalNumericInputHelper.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\GUI\\OptionalNumericInputHelper.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\GUI\\OptionalNumericInputHelper.cs",
+              "RelativeToolTip": "QLVTNN\\GUI\\OptionalNumericInputHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:56:02.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PhieuNhapSchemaContext.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuNhapSchemaContext.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\PhieuNhapSchemaContext.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuNhapSchemaContext.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\PhieuNhapSchemaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:55:42.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "PhieuChiNoDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuChiNoDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\PhieuChiNoDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\PhieuChiNoDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\PhieuChiNoDAL.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:54:32.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "HoaDonSchemaContext.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\HoaDonSchemaContext.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\HoaDonSchemaContext.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\HoaDonSchemaContext.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\HoaDonSchemaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:54:29.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "EmployeeDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\EmployeeDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\EmployeeDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\EmployeeDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\EmployeeDAL.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:53:38.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\DbHelper.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\DbHelper.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\DbHelper.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\DbHelper.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:53:26.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "CustomerDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CustomerDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\CustomerDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CustomerDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\CustomerDAL.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:53:19.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CongNoNccDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CongNoNccDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\CongNoNccDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CongNoNccDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\CongNoNccDAL.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:53:12.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CongNoKhDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CongNoKhDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\CongNoKhDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\CongNoKhDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\CongNoKhDAL.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:53:01.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AuthDAL.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\AuthDAL.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\DAL\\AuthDAL.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\DAL\\AuthDAL.cs",
+              "RelativeToolTip": "QLVTNN\\DAL\\AuthDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:52:50.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "PhieuThuNoBUS.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuThuNoBUS.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\BUS\\PhieuThuNoBUS.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\BUS\\PhieuThuNoBUS.cs",
+              "RelativeToolTip": "QLVTNN\\BUS\\PhieuThuNoBUS.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:52:11.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "FrmNhaCungCap.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhaCungCap.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\FrmNhaCungCap.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmNhaCungCap.cs",
+              "RelativeToolTip": "QLVTNN\\FrmNhaCungCap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T11:08:30.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "QlvtuDbContext.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\Data\\QlvtuDbContext.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\Data\\QlvtuDbContext.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\Data\\QlvtuDbContext.cs",
+              "RelativeToolTip": "QLVTNN\\Data\\QlvtuDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:47:03.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "EfDataTableHelper.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\Data\\EfDataTableHelper.cs",
+              "RelativeDocumentMoniker": "QLVTNN\\Data\\EfDataTableHelper.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\Data\\EfDataTableHelper.cs",
+              "RelativeToolTip": "QLVTNN\\Data\\EfDataTableHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:46:48.603Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

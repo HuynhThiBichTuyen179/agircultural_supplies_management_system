@@ -1,0 +1,79 @@
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\QLVTNN.exe.config
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\QLVTNN.exe
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\QLVTNN.pdb
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\EntityFramework.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\EntityFramework.SqlServer.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Buffers.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Collections.Immutable.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Memory.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Numerics.Vectors.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Reflection.Metadata.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\EntityFramework.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\EntityFramework.SqlServer.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Buffers.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Collections.Immutable.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Memory.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Numerics.Vectors.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Reflection.Metadata.xml
+D:\New folder\QLVTNN\QLVTNN\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.AssemblyReference.cache
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.SuggestedBindingRedirects.cache
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.exe.config
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmBaoCaoThongKe.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmCongNoKH.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmCongNoNCC.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmKhachHang.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmLogin.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmNhaCungCap.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmNhanVien.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyBanHang.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyCongNo.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyKhoHang.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyNhapHang.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLySP.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyTaiKhoan.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmTrangChu.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.Properties.Resources.resources
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.GenerateResource.cache
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.CoreCompileInputs.cache
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.Up2Date
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.exe
+D:\New folder\QLVTNN\QLVTNN\obj\Debug\QLVTNN.pdb
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\QLVTNN.exe.config
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\QLVTNN.exe
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\QLVTNN.pdb
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\EntityFramework.dll
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\EntityFramework.SqlServer.dll
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\Microsoft.Bcl.HashCode.dll
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\EntityFramework.xml
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\EntityFramework.SqlServer.xml
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\Microsoft.Bcl.HashCode.xml
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.AssemblyReference.cache
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.exe.config
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmBaoCaoThongKe.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmCongNoKH.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmCongNoNCC.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmKhachHang.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmLogin.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmNhaCungCap.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmNhanVien.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyBanHang.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyCongNo.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyKhoHang.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyNhapHang.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLySP.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmQuanLyTaiKhoan.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.FrmTrangChu.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.Properties.Resources.resources
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.GenerateResource.cache
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.CoreCompileInputs.cache
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.csproj.Up2Date
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.exe
+D:\QLVTNN\QLVTNN\QLVTNN\obj\Debug\QLVTNN.pdb
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\BouncyCastle.Cryptography.dll
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\itextsharp.dll
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\BouncyCastle.Cryptography.xml
+D:\QLVTNN\QLVTNN\QLVTNN\bin\Debug\itextsharp.xml

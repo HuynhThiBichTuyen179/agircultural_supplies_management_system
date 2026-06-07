@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FrmCongNoKH.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\frmquanlynhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frmquanlynhaphang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\QLVTNN\\QLVTNN\\QLVTNN\\frmquanlysp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:frmquanlysp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmCongNoKH.cs",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs",
+              "RelativeDocumentMoniker": "FrmCongNoKH.cs",
+              "ToolTip": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmCongNoKH.cs",
+              "RelativeToolTip": "FrmCongNoKH.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T10:49:02.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmQuanLyNhapHang.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs",
+              "RelativeDocumentMoniker": "FrmQuanLyNhapHang.cs",
+              "ToolTip": "D:\\New folder\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\New folder\\QLVTNN\\QLVTNN\\FrmQuanLyNhapHang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T10:42:44.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmQuanLySP.cs [Design]",
+              "DocumentMoniker": "D:\\QLVTNN\\QLVTNN\\QLVTNN\\frmQuanLySP.cs",
+              "RelativeDocumentMoniker": "frmQuanLySP.cs",
+              "ToolTip": "D:\\New folder\\QLVTNN\\QLVTNN\\frmQuanLySP.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\New folder\\QLVTNN\\QLVTNN\\frmQuanLySP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T10:42:13.268Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
